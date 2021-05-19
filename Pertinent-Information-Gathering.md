@@ -27,3 +27,5 @@ Stylish, modern lamp shade that creates brilliant ambient lighting for every roo
 it creates a unique and beautiful ambiance in any room or space.
 Lamp may be hung, placed directly on a hard surface, or adapted to an existing lighting fixture
 
+![](https://i.pinimg.com/originals/d1/91/1b/d1911b8bbc91b0159304aec5c80f812b.jpg)
+
