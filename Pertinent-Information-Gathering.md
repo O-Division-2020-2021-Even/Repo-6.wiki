@@ -19,8 +19,11 @@ The structure is inspired by an origami technique called snapology, and is made 
 ### 03.Solstice: shape shifting clock
 Solstice is a shape-shifting wooden clock designed by Matt Gilbert of the London-based studio Animaro. The new interior design object presents different configurations throughout the day, expanding to its widest form at noon when the sun is at its highest point, and contracting at 6 PM when the sun is near its lowest.The clock has two settings, one that completes a rotation every 60 seconds, and one that completes a rotation during a 12-hours cycle. To switch between the two modes, the user taps on a sensor located on the bottom of the clock
 ![](https://www.thisiscolossal.com/wp-content/uploads/2018/11/SolsticeClock_02.jpg)
-### Shape Shifting-Dynamic Aperture
+### 04.Shape Shifting-Dynamic Aperture
 The screens, controlled by computers. open, close and even travel horizontally to block the sun. The 145m-tall towers underneath, which were completed in 2012, are covered in glass, so the sunscreens reduce sunlight-generated heat in the building by at least 50% and probably help with the air conditioning bill as well!
 ![](https://static.boredpanda.com/blog/wp-content/uploads/2015/11/geometric-sun-shades-al-bahar-towers-abu-dhabi-6.jpg)
-
+### 05.Kreative puzzle lamp- gomb
+Stylish, modern lamp shade that creates brilliant ambient lighting for every room in your house, office, dorm, or outdoor space, Weddings & Party's, Mandap Lighting Decoration ,Home & Stage decoration, Palace & Banquet Hall, Bars, Club & Hotels, In Door -Outdoor Function.
+it creates a unique and beautiful ambiance in any room or space.
+Lamp may be hung, placed directly on a hard surface, or adapted to an existing lighting fixture
 
