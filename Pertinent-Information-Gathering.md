@@ -30,12 +30,22 @@ Lamp may be hung, placed directly on a hard surface, or adapted to an existing l
 ![](https://i.pinimg.com/originals/d1/91/1b/d1911b8bbc91b0159304aec5c80f812b.jpg)
 
 ## Links on Shape Shifting(Modular Furniture :Door)
-1.![shopping on shape shifting (eg-clocks)](https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg)
-2.![shape shifting box](https://www.sktoys.com/components/com_virtuemart/shop_image/product/full/shashibo_blue_planet_sha02bp_45d9a237588821.jpg)
-3.![shape shifting lamp](http://static.boredpanda.com/blog/wp-content/uploads/2015/06/stacked-lamp-with-templates-tutorial-to-make-your-own4__880.jpg)
-4.![modern shape shifting architecture](https://i.pinimg.com/originals/5c/0e/7d/5c0e7da2d3ab1f86fef245cac28efa56.jpg)
-5.
+1. [https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg](https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg)
+1. [https://www.sktoys.com/components/com_virtuemart/shop_image/product/full/shashibo_blue_planet_sha02bp_45d9a237588821.jpg](https://www.sktoys.com/components/com_virtuemart/shop_image/product/full/shashibo_blue_planet_sha02bp_45d9a237588821.jpg)
+1. [http://static.boredpanda.com/blog/wp-content/uploads/2015/06/stacked-lamp-with-templates-tutorial-to-make-your-own4__880.jpg](http://static.boredpanda.com/blog/wp-content/uploads/2015/06/stacked-lamp-with-templates-tutorial-to-make-your-own4__880.jpg)
+1. [https://i.pinimg.com/originals/5c/0e/7d/5c0e7da2d3ab1f86fef245cac28efa56.jpg](https://i.pinimg.com/originals/5c/0e/7d/5c0e7da2d3ab1f86fef245cac28efa56.jpg)
+1. [https://kraftmag.com/wp-content/uploads/2016/04/Wave-wood-by-Sebastian-Errazuriz-9.jpg](https://kraftmag.com/wp-content/uploads/2016/04/Wave-wood-by-Sebastian-Errazuriz-9.jpg)
+1. [https://youtu.be/MUt1YKtn6kM](https://youtu.be/MUt1YKtn6kM)
+1. [https://images.dwell.com/photos/6252665910903500800/6269906003133329408/small.gif](https://images.dwell.com/photos/6252665910903500800/6269906003133329408/small.gif)
+1. [https://youtu.be/2vJ6KN0sLSw](https://youtu.be/2vJ6KN0sLSw)
+1. [https://youtu.be/m9pYXTsah5M](https://youtu.be/m9pYXTsah5M)
+1. [https://youtu.be/0bl7GvB5jU8](https://youtu.be/0bl7GvB5jU8)
+
+## List of Components
+
+
 
 
  
 
+> 
