@@ -17,10 +17,15 @@ The screens, controlled by computers. open, close and even travel horizontally t
 ![](https://static.boredpanda.com/blog/wp-content/uploads/2015/11/geometric-sun-shades-al-bahar-towers-abu-dhabi-6.jpg)
 
 ### 02.Automatic folding gate
-
+Folding gates are a good alternative if the design of the swing gates is no longer satisfactory. The main reason for their replacement is basically the fact that the sash requires a lot of space for opening.
+The main advantage of any folding gate is to save space both outside and inside the room. In addition, the main part of the folding structure is suitable for use in places where a lot of snow falls. Everyone knows how difficult it is to open the swing gates after heavy snowfall.
 ![](https://5.imimg.com/data5/QM/IA/JC/SELLER-3795466/automatic-swing-gate-250x250.JPG)
+
 ### 03.Flexible revolving Doors
+A revolving door typically consists of three or four doors that hang on a central shaft and rotate around a vertical axis within a cylindrical enclosure. Revolving doors are energy efficient as they (acting as an airlock) prevent drafts, thus decreasing the loss of heating or cooling for the building.[1] Revolving doors were designed to relieve stack effect pressure in buildings. High-rise buildings experience immense pressure caused by air rushing through the building, referred to as 'Stack Effect' pressure. At the same time, revolving doors allow large numbers of people to pass in and out.
 ![](https://images.adsttc.com/media/images/5227/578c/e8e4/4ecd/aa00/0021/large_jpg/12.jpg?1378310023)
+
+
 ## Links on Shape Shifting(Modular Furniture :Door)
 1. [https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg](https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg)
 1. [https://www.sktoys.com/components/com_virtuemart/shop_image/product/full/shashibo_blue_planet_sha02bp_45d9a237588821.jpg](https://www.sktoys.com/components/com_virtuemart/shop_image/product/full/shashibo_blue_planet_sha02bp_45d9a237588821.jpg)
@@ -33,7 +38,25 @@ The screens, controlled by computers. open, close and even travel horizontally t
 1. [https://youtu.be/m9pYXTsah5M](https://youtu.be/m9pYXTsah5M)
 1. [https://youtu.be/0bl7GvB5jU8](https://youtu.be/0bl7GvB5jU8)
 
+
 ## List of Components
+
+|SL.NO| Name of the Component| Working Principle| Cost of the Component| 
+|-----|----------------------|------------------|----------------------|
+|1.|Arduino|It is a single-board microcontroller|Rs.4,249|
+|2.|Sensors|With no manual contact, one can operate the model|Rs.27.74|
+|3.|PC|Coding and operation|Rs.30,000|
+|4.|Breadboard|Breadboards are designed to work with through-hole electronic components|Rs.65.00|
+|5.|Actuators|An actuator requires a control signal and a source of energy|Rs.35,000|
+|6.|Wall Mount Fiber |Wall mount fiber patch panel is an integrated unit for fiber management|Rs.2,000| 
+|7.|Battery|A battery works on the oxidation and reduction reaction of an electrolyte with metals|Rs.4,000|
+|8.|Motor|An electric motor is an electrical machine that converts electrical energy into mechanical energy|Rs.50.00|
+|9.|Diode|The function of diode is to allow an electric current to pass in one direction, while blocking it in opposite direction|Rs.50.00|
+|10.|Micro Servo Motors |The angle of rotation in micro servo motor is controlled by the duration of pulse applied to its control PIN|Rs.150.00|
+
+## Sites were the components are available
+1. http://www.amazon.in
+2. http://flipkart.com
 
 
 
