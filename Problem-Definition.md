@@ -1,47 +1,43 @@
 # Problem Definition
+1.1 Question and Answers
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 |SI No.| Questions| Answers| Objectives| Functions| Constraints|
 |------|----------|--------|-----------|----------|------------|
-|01.| Where you like decorative to be placed?| floor/table or hang on wall|:heavy_check_mark:|-|-|
-|02.|Should the model be automatic or manual?|semi automatic |:heavy_check_mark:|-|-|
-|03.|What should be maximum weight of decorative you prefer?|less than 5 kg|-|-|:heavy_check_mark:|
-|04.|What should be the size of the decorative?|All dimensions should be less than 1.5feet|-|-|:heavy_check_mark:|
-|05.|Of what material you want the decorative?|Light weight materials|:heavy_check_mark:|-|-|
-|06.|Should decorative be mobile or stationary?|Stationary|:heavy_check_mark:|-|-|
-|07.|What maximum budget can you afford?|can't afford more than 5000|-|-|:heavy_check_mark:|
-|08.|Should the decorative be portable or fixed?|portable|:heavy_check_mark:|-|-|
-|09.|Do you like to have any decorative lights?|If budget permits|-|-|:heavy_check_mark:|
-|10.|What should be the energy source for decorative?|Electrical mains|:heavy_check_mark:|-|-|
-|11.|How do you want to operate it?|Anything is fine which suits it better|:heavy_check_mark:|-|-|
-|12.|Do you want the model to be user friendly?|Yes|:heavy_check_mark:|-|-|
-|13.|Which color you prefer for model?|Attractive color that must suit to the model , all kind of backgrounds and should catch eyes|-|:heavy_check_mark:|-|
-|14.|For what purpose you prefer this?|to decorate home and to used as mood refresher of family members|:heavy_check_mark:|-|-|
-|15.|What other features do you like to include in it?|That must have aesthetic look|:heavy_check_mark:|-|-|
-|16.|How many hours a day do you expect it to function?|it should function whole day |-|:heavy_check_mark:|-|
-|17.|What delivery time do you expect?|Within 3 months|-|-|:heavy_check_mark:|
-|18.|How do you expect it to shift it's shape?|It should change it's shape Constantly|-|:heavy_check_mark:|-| 
+|01.|Should the door be automatic or manual?| automatic |:heavy_check_mark:|-|-|
+|02.|What should be maximum weight of door you prefer?|less than 5 kg|-|-|:heavy_check_mark:|
+|03.|What should be the size of the door?|All dimensions should be less than 1.5feet|-|-|:heavy_check_mark:|
+|04.|Of what material you want the door?|Light weight materials|:heavy_check_mark:|-|-|
+|05.|What maximum budget can you afford?|can't afford more than 5000|-|-|:heavy_check_mark:|
+|06.|What should be the energy source for decorative?|Electrical mains|:heavy_check_mark:|-|-|
+|07.|How do you want to open and close the door?|we wish to have smart sensors to open and close the door |-|:heavy_check_mark:|-|
+|08.|Which color you prefer for door?|Attractive color that must suit to the door , all kind of backgrounds and should catch eyes|:heavy_check_mark:|-|-|
+|09.|Do you prefer to have any indicator?|Of course ,we want indicator to indicate for door kept open for long time|-|:heavy_check_mark:|-|
+|10.|What other features do you like to include in it?|That must have aesthetic look|:heavy_check_mark:|-|-|
+|11.|What is your expected deadline to complete the automatic modular door?|Within 3 months|-|-|:heavy_check_mark:|
+|12.|How do you expect it to shift it's shape?|It should change it's shape Constantly while opening and closing the door|-|:heavy_check_mark:|-| 
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Following Was Information Obtained From Clients And Users:
-### List Of Objectives :
-1. The decorative can be placed on table/floor or wall
-2. It should be Semi automatic
-3. Usage of light weight materials
-4. Decorative should be stationary
-5. It Should be portable
-6. power supply should be done through electrical mains
-7. operator(button or remote) can be anything that suits better
-8. It is used for the purpose to decorate a home and used as mood refresher
-9. That must be user friendly
-10.It should give aesthetic look
-### List of Functins:
-1. The color must suit the decorative, all kind of back grounds and It should catch eyes
-2. It should function a whole day
-3. Decorative should shift it's shape constantly
-###  List of Constraints:
-1. Weight must be within 5 kg
-2. All dimensions should be less than 1.5 feet
-3. Costs should not exceed Rs.5000
-4. Decorative lights can be added if budget permits
-5. Delivery must be done within 3 months
+### 1.2List Of Objectives :
+* Door should be automatic.
+* Material used for manufacturing door should be light in weight.
+* Energy must be obtained from electrical mains.
+* Door should have attractive color ,should suits all kind of backgrounds and catch eyes.
+* should have aesthetic look.
+### Problem definition version 1.1:-
+Door should be automatic which must be made by light weight material, power supply can be from electrical mains and should have attractive color ,should suits all kind of backgrounds , catch eyes and should have aesthetic look.
+### 1.2 List of Functins:
+* should have smart sensors to open and close door.
+* should have indicator to indicate for door kept open long time.
+* door should change its shape constantly while opening and closing the door.
+### Problem definition version 1.2
+Door should have smart sensors to open and close door and should have indicator to indicate for door kept open long time which  should change its shape constantly while opening and closing the door.
+### 1.2 List of Constraints:
+*  Weight must be within 5 kg
+*  All dimensions should be less than 1.5 feet
+*  Costs should not exceed Rs.5000
+*  Delivery must be done within 3 months
+### Problem definition version 1.3
+Door should restricted to not cross the weight more than 5kg ,all dimensions should not cross 1.5 feet which should cost less than Rs.5000.
 ## Problem statement:- 
-The decorative can be placed on table/floor or wall.  It should be Semi automatic ,should use light weight materials to manufacture it. It should be stationary and portable . Weight must be within 5 kg and all dimensions should be less than 1.5 feet. Costs should not exceed Rs.5000, Decorative lights can be added if budget permits and delivery must be done within 3 months. Power supply should be done through electrical mains, operator(button or remote) can be anything that suits better. It is used for the purpose to decorate a home and used as mood refresher. That must be user friendly ,should give aesthetic look. The color must suit the decorative, all kind of back grounds and It should catch eyes, should function a whole day and shift it's shape constantly.
+Door should be automatic which must be made by light weight material, power supply can be from electrical mains and should have attractive color ,should suits all kind of backgrounds , catch eyes and should have aesthetic look. It should have smart sensors to open and close door and should have indicator to indicate for door kept open long time which  should change its shape constantly while opening and closing the door. It should restricted to not cross the weight more than 5kg ,all dimensions should not cross 1.5 feet which should cost less than Rs.5000.
