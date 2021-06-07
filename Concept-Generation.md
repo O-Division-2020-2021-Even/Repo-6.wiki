@@ -14,7 +14,6 @@
 | |Select the shape|
 | |Arrange them in patterns|
 | |Set mechanism for shape shifting|
-| |Ensure Security|
 | |Allow Authorized entry|
 | |Prevent Unauthorized Entry|
 # Activity 2 
