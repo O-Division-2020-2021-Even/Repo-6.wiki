@@ -51,7 +51,9 @@
 
 # Concepts Design
 ## Concept 1
-
+![linkage mechanism](https://github.com/O-Division-2020-2021-Even/Repo-6/blob/main/WhatsApp%20Image%202021-06-08%20at%2000.03.23.jpeg)
+## Concept 2
+![saksi ](https://github.com/O-Division-2020-2021-Even/Repo-6/blob/main/WhatsApp%20Image%202021-06-08%20at%2002.56.21.jpeg)
 
 
 
