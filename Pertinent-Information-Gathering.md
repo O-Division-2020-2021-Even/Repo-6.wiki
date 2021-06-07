@@ -1,21 +1,26 @@
-# Decoratives
+# Decoratives-
 # Modular Furniture(Automatic Door)-Shape Shifting
 ## Need statement
 A science and automata museum interested in exhibiting interactive and decorative science models in an event. So the museum is looking for nominations.
 ## Intronduction
 Something that is decorative is intended to look pretty or attractive. The curtains are for purely decorative purpose. The purpose of decoration is to make the space more aesthetically pleasing and functionally useful for the occupants, but this may include consideration of wider contextual issues such as fashion, culture, and so on.
-### History of Decoratives:
-Decorative art dates back to ancient cultures. In Japan, prehistoric artisans began crafting pottery in 14000 BCE, the onset of the Jōmon period. The era's “rope-patterned” earthenware is known for its small size and rounded bottom, which indicate that the vessels were likely used to cook food over a fire.
-### Evolution of Decoratives:
-Earlier humans used designed pots and some historic arts to decorate there homes. Some people used to have a prestige in decorating their homes and workplaces. then some kings and rulers started using animal skin for this purpose. As time evolved humans started decorating by technical objects to show status. Now a days we see that decoratives are eye  satisfying and use some technologies.
+Modular furniture are furniture or groups of furniture manufactured in factories. Unlike carpentry, which is done at the residence of the customer, modular furniture is created with a specific set of instruments inside the factory way faster.
+All you have to do is share your design expectations with the interior design brand concerned and your furniture will be ready in a week. Add two days to that list and that is the total time you would need to spend to get your furniture.
+Modular furniture is also the easiest to build and rebuild. Suppose you are relocating to a new apartment and have just the right space for your modular kitchen. You can just disassemble your furniture in your past apartment, shift it, and fix it in your present place without any hassle.
+Now, imagine that ease of movement and assembling available for doors too and that’s exactly what Durian has brought to its bustling community of builders, B2B, and direct consumers. Let’s understand how modular doors will tap into a booming market in the near future.
+Durian’s modular doors strive to create a separate demand pipeline and are actually supported by carpenters on board who are otherwise indispensable in other furniture verticals of the brand. Respecting the finesse of carpenters, we believe that modular doors are a new way forward.
+
 ## Existing Solutions:-
 
 ### 01.Shape Shifting-Dynamic Aperture-(Glass window door)
 The screens, controlled by computers. open, close and even travel horizontally to block the sun. The 145m-tall towers underneath, which were completed in 2012, are covered in glass, so the sunscreens reduce sunlight-generated heat in the building by at least 50% and probably help with the air conditioning bill as well!
 ![](https://static.boredpanda.com/blog/wp-content/uploads/2015/11/geometric-sun-shades-al-bahar-towers-abu-dhabi-6.jpg)
 
+### 02.Automatic folding gate
 
-
+![](https://5.imimg.com/data5/QM/IA/JC/SELLER-3795466/automatic-swing-gate-250x250.JPG)
+### 03.Flexible revolving Doors
+![](https://images.adsttc.com/media/images/5227/578c/e8e4/4ecd/aa00/0021/large_jpg/12.jpg?1378310023)
 ## Links on Shape Shifting(Modular Furniture :Door)
 1. [https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg](https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg)
 1. [https://www.sktoys.com/components/com_virtuemart/shop_image/product/full/shashibo_blue_planet_sha02bp_45d9a237588821.jpg](https://www.sktoys.com/components/com_virtuemart/shop_image/product/full/shashibo_blue_planet_sha02bp_45d9a237588821.jpg)
