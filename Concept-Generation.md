@@ -2,9 +2,9 @@
 |Functions from user perspective| Functions from designer perspective|
 |-------------------------------|------------------------------------|
 |Aesthetic pleasuring| Act according to instructions|  
-|Ensure Security| Open the door|
+|Shifting Shapes| Open the door|
 |Sensory Actions| Close the door|
-|Shifting Shapes| Indicate after time extension|
+|indicate if the door kept open for long time| Indicate after time extension|
 | |Shape sifting|
 | |Set the time|
 | |Coordination between parts| 
