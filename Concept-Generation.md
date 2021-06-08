@@ -17,7 +17,7 @@
 | |Allow Authorized entry|
 | |Prevent Unauthorized Entry|
 # Activity 2 
-![function tree](https://github.com/O-Division-2020-2021-Even/Repo-6/blob/main/WhatsApp%20Image%202021-06-08%20at%2009.19.44.jpeg)
+![func tree](https://github.com/O-Division-2020-2021-Even/Repo-6/blob/main/O%20ED2%20Worksheet%20MA_10%20%26%2011%20-%20Google%20Sheets%20-%20Google%20Chrome%2008-06-2021%2011_27_27%20(2).png)
 # Activity 3
 | Sub functions | Means 1 | Means 2 | Means 3 | Means 4|
 |---------------|---------|---------|---------|-------|
