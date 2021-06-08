@@ -25,6 +25,16 @@ The main advantage of any folding gate is to save space both outside and inside 
 A revolving door typically consists of three or four doors that hang on a central shaft and rotate around a vertical axis within a cylindrical enclosure. Revolving doors are energy efficient as they (acting as an airlock) prevent drafts, thus decreasing the loss of heating or cooling for the building.[1] Revolving doors were designed to relieve stack effect pressure in buildings. High-rise buildings experience immense pressure caused by air rushing through the building, referred to as 'Stack Effect' pressure. At the same time, revolving doors allow large numbers of people to pass in and out.
 ![](https://images.adsttc.com/media/images/5227/578c/e8e4/4ecd/aa00/0021/large_jpg/12.jpg?1378310023)
 
+### 04.Cabinate foldable doors
+A modular kitchen is one that is made up of pre-made cabinet parts. These parts are fitted together to create a whole, functional kitchen design. Modular cabinets are popular in kitchen remodeling projects and are available in two main types: upper and lower units. There are also full units such as closets or pantries that fit from floor to ceiling, or almost to the ceiling. Since a modular kitchen is prebuilt and purchased ready made in sections, often flat packed for home assembly, it's the opposite of a custom made kitchen that is built on site.
+
+![cabinate doors](https://tse3.mm.bing.net/th?id=OIP.qMzThRxKzSqXdjBaHR2qYwHaEK&pid=Api&P=0&w=280&h=158)
+
+### 05.Fancy gates or doors
+A new fencing system uses the same tried and tested hardware as a standard sliding gate, but with a twist; the vertically operable slats sink into the ground in less than five seconds, disappearing completely. The Fancy Fence was created to streamline accessibility, while also improving the visual bulk of traditional fences by removing all horizontal elements. The system can be installed in an infinite number of configurations and incorporates elegantly designed fixed slats, the retractable gate and an "invisible" walkway gate. The Fancy Fence's vertical mechanism reduces the overall footprint needed for sliding or swinging gates, meaning that the space adjacent to the fence can be fully functional. The invisible walkway gate retains a hinged joint for quick pedestrian access. 
+
+![Fancy fence/gates/doors](https://tse3.mm.bing.net/th?id=OIP.c-7KvuusN7f-PBQqo4o2QAHaD4&pid=Api&P=0&w=311&h=164)
+
 
 ## Links on Shape Shifting(Modular Furniture :Door)
 1. [https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg](https://sc04.alicdn.com/kf/HTB10ZCca6vuK1Rjy0Faq6x2aVXah.jpg_Q55.jpg)
@@ -53,6 +63,7 @@ A revolving door typically consists of three or four doors that hang on a centra
 |8.|Motor|An electric motor is an electrical machine that converts electrical energy into mechanical energy|Rs.50.00|
 |9.|Diode|The function of diode is to allow an electric current to pass in one direction, while blocking it in opposite direction|Rs.50.00|
 |10.|Micro Servo Motors |The angle of rotation in micro servo motor is controlled by the duration of pulse applied to its control PIN|Rs.150.00|
+
 
 ## Sites were the components are available
 1. http://www.amazon.in
